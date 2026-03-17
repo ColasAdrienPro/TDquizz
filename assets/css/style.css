@@ -1,0 +1,45 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  background-color: grey;
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  margin: 25px;
+  font-size: 100px;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  margin: 50px 500px;
+  padding: 150px;
+  button {
+    padding: 25px;
+    background-color: green;
+    border-radius: 50px;
+  }
+}
+
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  border: 1px solid black;
+  
+  
+}
+
+.title {
+  text-align: center;
+}
+
+.choicebox {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  .button {
+  }
+}
